@@ -1,0 +1,5 @@
+{
+  "name": "Shed Plan AI Generator",
+  "description": "An AI-powered application to generate custom building plans for outdoor sheds, including step-by-step instructions, materials lists, and framing schematics.",
+  "requestFramePermissions": []
+}
